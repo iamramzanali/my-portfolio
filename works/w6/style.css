@@ -1,0 +1,79 @@
+@charset "utf-8";
+
+body {
+margin: 0;
+font-family: sans-serif;
+color:#252525;
+font-size:16px;
+background-color: aquamarine;
+}
+
+.container {
+margin: 0 auto;
+max-width: 900px;
+}
+
+header {
+padding: 20px;
+    background: rgb(150,34,195);
+background: linear-gradient(0deg, rgba(150,34,195,1) 0%, rgba(253,71,253,45) 100%);
+background-color: #20b2aa;
+}
+
+main {
+padding: 20px;
+background-color:#ff7f50;
+}
+footer {
+padding: 10px;
+background-color: #eee8aa;
+text-align: center;
+}
+
+h1{
+color:#fff;
+text-align: center;
+}
+
+h2 {
+padding: 15px;
+border-bottom: 4px dotted #00a3af;
+color:#00a3af;
+}
+
+img{
+max-width:100%;
+height:auto;
+}
+
+.naka{
+text-align: center;
+}
+
+.box{
+padding: 20px;
+margin: 20px;
+border:2px solid #00a3af;
+border-radius: 15px;
+display: flex;
+flex-wrap:wrap;
+justify-content: space-around;
+}
+
+.ggmap {
+position: relative;
+padding-bottom: 56.25%;
+padding-top: 30px;
+height: 0;
+overflow: hidden;
+}
+
+.ggmap iframe,
+.ggmap object,
+.ggmap embed {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+}

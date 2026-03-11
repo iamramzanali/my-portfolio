@@ -1,0 +1,30 @@
+@charset "utf-8";
+
+
+.move {
+	margin: 0 auto 0 auto;
+	max-width: 960px;
+	padding-top: 20px;
+}
+
+/* スライドショー
+------------------------------------------------------------*/
+
+.group_imageWrap {
+	position: relative;
+}
+.group_image {
+	position: absolute;
+	top: 0;
+	left: 0;
+	opacity: 0;
+	transition-duration: 0.8s;
+	transition-property: opacity;
+	transition-delay: 0.5s;
+}
+.group_image.isCurrent {
+	z-index: 1;
+	position: relative;
+	opacity: 1;
+	transition-delay: 0s;
+}

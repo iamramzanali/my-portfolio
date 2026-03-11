@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ALI MD RAMZAN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">RAMZAN</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">ホーム</a></li>
+                <li><a href="works.html" data-i18n="works">作品</a></li>
+            </ul>
+            <div class="lang-switch">
+                <button class="lang-btn active" data-lang="ja">JP</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-small" data-i18n="greeting">こんにちは</span>
+                    <span class="hero-title-large">ALI MD RAMZAN</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="subtitle">Webデザイナー & グラフィックデザイナー</p>
+                <a href="works.html" class="btn" data-i18n="viewWorks">作品を見る</a>
+            </div>
+            <div class="hero-image">
+                <img src="img/saw.jpg" alt="Profile">
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container">
+                <h2 class="section-title" data-i18n="about">私について</h2>
+                <div class="about-content">
+                    <p class="about-text" data-i18n="aboutText">私は責任感を持って最後までやり遂げ、困難な状況でも周囲と協力して前進ってきました。任された仕事を投げ出さず課題を解決する姿勢から、仲間から「安心して任せられる人」と評価され、信頼関係を築いてきました。また、常に笑顔を心がけることでチームの雰囲気を明るくし、リーダーシップを発揮して目標達成に貢献、こうした経験を通じて、協調性と主体性を磨くことができたと考えています。</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label" data-i18n="countryLabel">出身国</span>
+                            <span class="info-value" data-i18n="country">バングラデシュ</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-i18n="schoolLabel">学校</span>
+                            <span class="info-value" data-i18n="school">NIPPONおもてなし専門学校 ITコース</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-i18n="gradLabel">卒業予定</span>
+                            <span class="info-value" data-i18n="grad">2026年3月</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label" data-i18n="certLabel">資格</span>
+                            <span class="info-value" data-i18n="cert">日本語検定N3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills">
+            <div class="container">
+                <h2 class="section-title" data-i18n="skills">スキル</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">&#60;/&#62;</div>
+                        <h3 data-i18n="html">HTML5/CSS3</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Ps</div>
+                        <h3>Photoshop</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Ai</div>
+                        <h3>Illustrator</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">JQ</div>
+                        <h3>jQuery</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Ex</div>
+                        <h3>Excel</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">JP</div>
+                        <h3 data-i18n="japanese">日本語</h3>
+                        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2 data-i18n="ctaTitle">一緒にワークしましょう</h2>
+                <p data-i18n="ctaText">新しいプロジェクトのご依頼をお待ちしています</p>
+                <a href="works.html" class="btn btn-outline" data-i18n="viewWorks2">作品を見る</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 ALI MD RAMZAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                home: "Home",
+                works: "Works",
+                greeting: "Hello, I'm",
+                subtitle: "Web Designer & Graphic Designer",
+                viewWorks: "View Works",
+                viewWorks2: "View Works",
+                about: "About Me",
+                aboutText: "I have a strong sense of responsibility and work diligently until the end. Even in difficult situations, I collaborate with those around me to move forward. Since I never give up on assigned tasks and always work to solve problems, my colleagues have trusted me and described me as 'someone you can rely on with peace of mind.' I always keep a smile to brighten the team's atmosphere and take leadership to contribute to achieving goals. Through these experiences, I have developed teamwork skills and proactivity.",
+                countryLabel: "Country",
+                country: "Bangladesh",
+                schoolLabel: "School",
+                school: "NIPPON Omotenashi College - IT Course",
+                gradLabel: "Graduation",
+                grad: "March 2026",
+                certLabel: "Certification",
+                cert: "Japanese Language N3",
+                skills: "Skills",
+                html: "HTML5/CSS3",
+                japanese: "Japanese",
+                ctaTitle: "Let's Work Together",
+                ctaText: "I'm looking forward to new project inquiries"
+            },
+            ja: {
+                home: "ホーム",
+                works: "作品",
+                greeting: "こんにちは",
+                subtitle: "Webデザイナー & グラフィックデザイナー",
+                viewWorks: "作品を見る",
+                viewWorks2: "作品を見る",
+                about: "私について",
+                aboutText: "私は責任感を持って最後までやり遂げ、困難な状況でも周囲と協力して前進ってきました。任された仕事を投げ出さず課題を解決する姿勢から、仲間から「安心して任せられる人」と評価され、信頼関係を築いてきました。また、常に笑顔を心がけることでチームの雰囲気を明るくし、リーダーシップを発揮して目標達成に貢献、こうした経験を通じて、協調性と主体性を磨くことができたと考えています。",
+                countryLabel: "出身国",
+                country: "バングラデシュ",
+                schoolLabel: "学校",
+                school: "NIPPONおもてなし専門学校 ITコース",
+                gradLabel: "卒業予定",
+                grad: "2026年3月",
+                certLabel: "資格",
+                cert: "日本語検定N3",
+                skills: "スキル",
+                html: "HTML5/CSS3",
+                japanese: "日本語",
+                ctaTitle: "一緒にワークしましょう",
+                ctaText: "新しいプロジェクトのご依頼をお待ちしています"
+            }
+        };
+
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+            
+            localStorage.setItem('lang', lang);
+        }
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+        });
+
+        const savedLang = localStorage.getItem('lang') || 'ja';
+        setLanguage(savedLang);
+    </script>
+</body>
+</html>
